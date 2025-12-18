@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Menu API</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<div class="container my-5">
+
+  <h2 class="text-center mb-4"> Food Menu</h2>
+
+  <input
+    type="text"
+    id="searchInput"
+    class="form-control mb-4"
+    placeholder="Search food by name..."
+  >
+
+  <h5 id="notFound" class="text-danger text-center d-none">❌ No food found</h5>
+
+  <div id="foodContainer" class="row g-4"></div>
+  
+  <div id="detailsContainer" class="mt-5"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
